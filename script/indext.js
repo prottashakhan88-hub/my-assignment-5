@@ -9,10 +9,11 @@ addEventListener("click", function () {
 let count = 0;
  document.getElementById("heart-btn")
     .addEventListener("click", function (){
+    
         count++;
     })
 
-document.querySelector('heart-icon').addEventListener("click", function(){
+document.querySelectorAll('heart-icon').addEventListener("click", function(){
     
 })
 
@@ -26,9 +27,9 @@ document.querySelectorAll(".call-btn")
 const  clears = document.querySelectorAll("Call History");
 console.log(clears);
 
-// for (let Clear of clears) {
-//     Call.classList.remove("Call History")
-// }
+for (let Clear of clears) {
+    Call.classList.remove("Call History")
+ }
 
 
  document.getElementById("copy-btn-1").
