@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Service</title>
+      <!--daisyui cdn-->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <!--tailwindcss cdn-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!--font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+     integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="flex md:flex-row flex-col text-xl justify-between  p-2">
+        <div class="left div text-center">
+            <img src="./assets/logo.png" class="h-[80px]" alt="">
+            <h1 class="font-bold text-right">Emergency Service</h1>
+        </div>
+        <div class="right div  flex justify-between items-center gap-2 ">
+              <span id="heart-icon-count" class="font-bold">0</span><img src="./assets/heart.png" class="h-[30px]  bg-green-100 rounded-2xl " alt="">
+              <span id="coin-icon-count" class="font-bold">100</span><img src="./assets/coin.png" class="h-[30px] bg-green-100 rounded-2xl" alt="">
+            <button id="" class="btn items-center rounded-xl bg-green-500 text-white"> 0 Copy</button>
+        </div>
+    </header>
+   <!--hero secasion-->
+    <div class="bg-green-900 flex flex-col justify-center items-center w-384 h-80 ">
+        <img src="./assets/logo-dark.png"  class="h-[80px]" alt="">
+        <h1 class="font-bold text-white">Emergency Service Directory</h1>
+        <p class="text-white">Government Emergency Services at Your Fingertip A Project by  Government of the Peoples Republic of Banglades</p>
+    </div>
+    <main class="bg-green-100 ">
+       <section id="banner"></section>
+       <section id="Service-container" class="w-12/12 mx-auto py-10 grid grid-cols-12 gap-8 ">
+        <section id="Service-box" class="bg-green-100 md:col-span-9 col-span-12">
+        <div id="" class="Service-items grid md:grid-cols-3  grid-cols-1 gap-5">
+            <!--service cart 1-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex flex-col justify-between items-end">
+                  <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/emergency.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="cart-title-1" class="card-title">National Emergency Number</h2>
+                 <p class="service-name">National Emergency</p>
+                 <span id="service-number-1" class="font-extrabold">999</span>
+                 <p class="bg-gray-100 rounded">All</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-1" class="btn" > 🫩Copy</button>
+                      <button   id="call-btn-1"
+                      class="btn bg-green-500 rounded-xl text-white" >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+            <!--service cart 2-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex flex-col justify-between items-end ">
+                  <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/police.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="cart-title-2" class="card-title">Police Helpline Number</h2>
+                 <p class="service-name">Police</p>
+                 <span id="service-number-2" class="font-extrabold">999</span>
+                 <p class="bg-gray-100">Police</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-2" class="btn" > 🫩Copy</button>
+                      <button id="call-btn-2" class="btn bg-green-500 rounded-xl text-white"  >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+            <!--service cart 3-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex flex-col justify-between items-end ">
+                 <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/fire-service.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="card-title-3" class="card-title">Fire Service Number</h2>
+                 <p class="service-name">Fire Service</p>
+                 <span id="service-number-3" class="font-extrabold">999</span>
+                 <p class="bg-gray-100">Fire</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-3" class="btn" > 🫩Copy</button>
+                      <button id="call-btn-3" class="btn bg-green-500 rounded-xl text-white"  >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+        </div>
+        <div class="Service-items grid md:grid-cols-3  grid-cols-1 gap-5">
+            <!--service cart 4-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex flex-col justify-between items-end ">
+                 <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/ambulance.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="card-title-4" class="card-title">Ambulance Service</h2>
+                 <p class="service-name">Ambulance</p>
+                 <span id="service-number-4" class="font-extrabold">1994-999999</span>
+                 <p class="bg-gray-100">Health</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-4" class="btn" > 🫩Copy</button>
+                      <button id="call-btn-4" class="btn bg-green-500 rounded-xl text-white"  >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+            <!--service cart 5-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex  flex-col justify-between items-center ">
+                <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/emergency.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="cart-title-5" class="card-title">Women & Child Helpline</h2>
+                 <p class="service-name">Women & Child Helpline</p>
+                 <span id="service-number-5" class="font-extrabold">109</span>
+                 <p class="bg-gray-100">Help</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-5" class="btn" > 🫩Copy</button>
+                      <button id="call-btn-5" class="btn bg-green-500 rounded-xl text-white"  >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+            <!--service cart 6-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex flex-col justify-between items-end ">
+                 <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/emergency.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="cart-title-6" class="card-title">Anti-Corruption Helpline</h2>
+                 <p class="service-name">Anti-Corruption</p>
+                 <span id="service-number-6" class="font-extrabold">106</span>
+                 <p class="bg-gray-100">Govt</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-6" class="btn" > 🫩Copy</button>
+                      <button id="call-btn-6" class="btn bg-green-500 rounded-xl text-white"  >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+        </div>
+        <div class="Service-items grid md:grid-cols-3  grid-cols-1 gap-5">
+            <!--service cart 7-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex flex-col justify-between items-end ">
+                 <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/emergency.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="cart-title-7" class="card-title">Electricity Helpline</h2>
+                 <p class="service-name">Electricity Outage</p>
+                 <span id="service-number-7" class="font-extrabold">16216</span>
+                 <p class="bg-gray-100">Electricity</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-7" class="btn" > 🫩Copy</button>
+                      <button id="call-btn-7" class="btn bg-green-500 rounded-xl text-white"  >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+            <!--service cart 8-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex flex-col justify-between items-end ">
+                <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/brac.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="cart-title-8" class="card-title">Brac Helpline</h2>
+                 <p class="service-name">Brac</p>
+                 <span id="service-number-8" class="font-extrabold">16445</span>
+                 <p class="bg-gray-100">NGO</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-8" class="btn" > 🫩Copy</button>
+                      <button id="call-btn-8" class="btn bg-green-500 rounded-xl text-white"  >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+            <!--service cart 9-->
+            <div class="card bg-base-100 w-90 shadow-sm m-3">
+              <div class="flex flex-col justify-between items-end ">
+                 <i id="heart-btn" class="fa-regular fa-heart "></i>
+              </div>
+             <div class="card-body">
+                 <img src="./assets/Bangladesh-Railway.png"  class="h-[20px] w-[20px]" alt="">
+                 <h2 id="cart-title-9" class="card-title">Bangladesh Railway Helpline </h2>
+                 <p class="service-name">Bangladesh Railway</p>
+                 <span id="service-number-9" class="font-extrabold">163</span>
+                 <p class="bg-gray-100">Travel</p>
+                 <div class="card-actions justify-between">
+                      <button id="copy-btn-9" class="btn" > 🫩Copy</button>
+                      <button id="call-btn-9" class="btn bg-green-500 rounded-xl text-white"  >
+                         📞 Call
+                      </button>
+                   </div>
+               </div>
+            </div>
+        </div>
+        </section>
+            <aside id="cart-box" class="bg-white md:col-span-3 col-span-12">
+              <div class=" p-5 flex justify-between items-center">
+                <h1 id="cart-title" class="font-bold mb-5"><i class="fa-solid fa-clock"></i>Call History</h1>
+                <button id="clear-btn" class=" text-center  w-12 h-8 rounded-xl bg-green-500 text-white"> Clear </button>
+              </div> 
+            </aside>
+      </section>
+
+   </main>
+      <script src="./script/indext.js"></script>
+</body>
+</html>
