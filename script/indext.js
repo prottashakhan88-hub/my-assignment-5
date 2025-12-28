@@ -1,38 +1,78 @@
-// console.log(document);
+let heartCount = 0;
+let coins = 100;
+let copyCount = 0;
 
-document.getElementById("call-btn-1").
-addEventListener("click", function () {
-    alert("National Emergency 999 clicked");
+const heartTextCount = document.getElementById("heartTextCount");
+const coinTextCount = document.getElementById("coinTextCount");
+const callHistory = document.getElementById("histories");
+const heartBtn = document.getElementById("heartBtn");
+const copyBtn = document.getElementById("copyBtn");
+const copyTextCount = document.getElementById("copyTextCount");
+const clearBtn = document.getElementById("clearBtn");
+
+//  Heart Button Logic
+document.querySelectorAll("#heartBtn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    heartCount++;
+    heartTextCount.innerText = heartCount;
+  });
 });
 
+//  Call Button Logic
+document.querySelectorAll("#callBtn").forEach((btn) => {
+  btn.addEventListener("click", (e) => {
+    let coins = Number(coinTextCount.innerText);
 
-let count = 0;
- document.getElementById("heart-btn")
-    .addEventListener("click", function (){
-    
-        count++;
-    })
+    if (coins < 20) {
+      alert("You don't have enough coins!");
+      return;
+    }
 
-document.querySelectorAll('heart-icon').addEventListener("click", function(){
-    
-})
+    const card = e.currentTarget.closest(".card");
+    console.log(card);
+    const serviceName = card.querySelector(".service-name").innerText;
+    const serviceNumber = card.querySelector("#service-number").innerText;
+    // const serviceName = btn.dataset.name;
+    // const serviceNumber = btn.dataset.number;
 
+    coins -= 20;
+    coinTextCount.innerText = coins;
 
-let  coins = 100;
-document.getElementById("coins");
-document.querySelectorAll(".call-btn")
+    alert(`Calling ${serviceName} Number: ${serviceNumber}`);
+    console.log(serviceName, serviceNumber);
 
+    addToHistory(serviceName, serviceNumber);
+  });
+});
 
+document.querySelectorAll("#copyBtn").forEach((btn) => {
+  btn.addEventListener("click", (e) => {
+    const card = e.currentTarget.closest(".card");
+    const number = card.querySelector("#service-number").innerText;
 
-const  clears = document.querySelectorAll("Call History");
-console.log(clears);
+    navigator.clipboard.writeText(number);
 
-for (let Clear of clears) {
-    Call.classList.remove("Call History")
- }
+    copyCount++;
+    document.getElementById("copyTextCount").innerText = `${copyCount} Copy`;
 
+    alert(`Copied: ${number}`);
+  });
+});
 
- document.getElementById("copy-btn-1").
- addEventListener("click", function () {
-     alert("National Emergency 999 clicked")
- });
+//  Add to Call History
+function addToHistory(name, number) {
+  const history = document.getElementById("histories");
+
+  const li = document.createElement("li");
+  li.className = "p-3 bg-base-100 rounded shadow";
+
+  li.innerHTML = `
+    <strong>${name}</strong><br>
+    <span class="text-sm text-gray-500">${number}</span>
+  `;
+
+  history.appendChild(li);
+}
+clearBtn.addEventListener("click", () => {
+  callHistory.innerHTML = "";
+});
