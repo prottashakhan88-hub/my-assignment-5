@@ -32,8 +32,6 @@ document.querySelectorAll("#callBtn").forEach((btn) => {
     console.log(card);
     const serviceName = card.querySelector(".service-name").innerText;
     const serviceNumber = card.querySelector("#service-number").innerText;
-    // const serviceName = btn.dataset.name;
-    // const serviceNumber = btn.dataset.number;
 
     coins -= 20;
     coinTextCount.innerText = coins;
@@ -62,13 +60,15 @@ document.querySelectorAll("#copyBtn").forEach((btn) => {
 //  Add to Call History
 function addToHistory(name, number) {
   const history = document.getElementById("histories");
+  const callTime = new Date().toLocaleTimeString();
 
   const li = document.createElement("li");
-  li.className = "p-3 bg-base-100 rounded shadow";
+  li.className = "p-5 bg-base-100 rounded shadow gap-5";
 
   li.innerHTML = `
     <strong>${name}</strong><br>
     <span class="text-sm text-gray-500">${number}</span>
+     <span class="text-sm px-20 text-gray-500">${callTime}</span>
   `;
 
   history.appendChild(li);
@@ -76,3 +76,30 @@ function addToHistory(name, number) {
 clearBtn.addEventListener("click", () => {
   callHistory.innerHTML = "";
 });
+// Hotline number copied
+const copyButtons = document.querySelectorAll(".copyBtn");
+
+copyButtons.forEach((btn) => {
+  btn.addEventListener("click", function () {
+    const card = this.closest(".card");
+    const number = card.querySelector("#service-number").innerText;
+
+    navigator.clipboard
+      .writeText(number)
+      .then(() => {
+        alert("Copied: " + number);
+      })
+      .catch((err) => {
+        console.log("Copy failed", err);
+      });
+  });
+});
+// document.querySelectorAll("copyBtn").forEach((button) => {
+//   button.addEventListener("click", function () {
+//     const number =
+//       this.closest(".card").querySelector("#service-number").innerText;
+
+//     navigator.clipboard.writeText(number);
+//     alert("Hotline number copied: " + number);
+//   });
+// });
