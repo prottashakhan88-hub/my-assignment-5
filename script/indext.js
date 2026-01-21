@@ -94,12 +94,12 @@ copyButtons.forEach((btn) => {
       });
   });
 });
-// document.querySelectorAll("copyBtn").forEach((button) => {
-//   button.addEventListener("click", function () {
-//     const number =
-//       this.closest(".card").querySelector("#service-number").innerText;
+document.querySelectorAll("copyBtn").forEach((button) => {
+  button.addEventListener("click", function () {
+    const number =
+      this.closest(".card").querySelector("#service-number").innerText;
 
-//     navigator.clipboard.writeText(number);
-//     alert("Hotline number copied: " + number);
-//   });
-// });
+    navigator.clipboard.writeText(number);
+    alert("Hotline number copied: " + number);
+  });
+});
